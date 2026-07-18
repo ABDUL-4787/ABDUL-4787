@@ -26,7 +26,11 @@ Currently interning at FlyRank, building and evaluating supervised ML models for
 
 ## 🔧 Currently building
 
-> **NodeShare** — A peer-to-peer compute marketplace for students and developers to rent idle laptops/PCs at below-cloud prices. Think Airbnb for GPU/CPU compute — no crypto, just fiat payments and scheduled availability. MVP live. Docker + payments next.
+An ambitious project for developers.
+
+Keeping it under wraps while I focus on building the right product.
+
+Stay tuned. 🚀
 
 ---
 
