@@ -18,9 +18,9 @@
 
 ## About me
 
-I'm a final-year AI & ML student (9.3 GPA) who takes projects from idea to deployed system — not just notebooks. My work spans computer vision pipelines, regression models for materials science, edge AI on microcontrollers, and full-stack web apps with live APIs.
+I'm an AI enthusiast who takes projects from idea to deployed system — not just notebooks. My work spans computer vision pipelines, regression models for materials science, edge AI on microcontrollers, and full-stack web apps with live APIs.
 
-Currently interning at FlyRank, building and evaluating supervised ML models for real enterprise problems. I care about writing clean code, understanding *why* a model works (not just that it does), and building things that hold up outside of a Colab cell.
+I have done internship at FlyRank, building and evaluating supervised ML models for real enterprise problems. I care about writing clean code, understanding *why* a model works (not just that it does), and building things that hold up outside of a Colab cell.
 
 ---
 
